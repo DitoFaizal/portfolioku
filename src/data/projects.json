@@ -2,7 +2,7 @@
   {
     "name": "Etoya Web Application (PAB)",
     "desc": "An application for recording water meter readings and processing customer payments for water services. It supports automated billing, payment tracking, and generates detailed usage reports. Built to improve efficiency for utility management and reduce manual errors in meter reading and billing.",
-    "image": "project1",
+    "image": "project3",
     "category": "web",
     "links": {
       "view": "https://yourwebsite.com",
@@ -12,7 +12,7 @@
   {
     "name": "Baby Heartbeat Simulator",
     "desc": "A tool for calibrating fetal doppler devices using IoT technology. It simulates realistic baby heartbeats with configurable BPM ranges, allowing healthcare professionals and technicians to test, calibrate, and validate doppler devices. Includes IoT integration for remote monitoring and data logging.",
-    "image": "project2",
+    "image": "project4",
     "category": "Internet of Things",
     "links": {
       "view": "https://yourwebsite.com",
@@ -22,7 +22,7 @@
   {
     "name": "Installation of router and LAN cable",
     "desc": "Installation of a router and LAN cable for an additional access point device at the customer's premises.",
-    "image": "project3",
+    "image": "project5",
     "category": "Network",
     "links": {
       "view": "https://yourwebsite.com",
@@ -32,7 +32,7 @@
   {
     "name": "fiber optic cable repair",
     "desc": "repair of a broken fiber optic (FO) cable for a customer.",
-    "image": "project4",
+    "image": "project6",
     "category": "Network",
     "links": {
       "view": "https://yourwebsite.com",
