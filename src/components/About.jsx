@@ -20,7 +20,7 @@ export default function About() {
       <h2 className="about-title"><FontAwesomeIcon icon={faUser} /> About <span className="highlight">Me</span></h2>
       <div className="about-container">
         <div className="about-image" ref={tiltRef}>
-          <img src="/assets/images/Aku.jpeg" alt="Dito Faizal Afif" />
+          <img src="/assets/images/Aku1.jpeg" alt="Dito Faizal Afif" />
         </div>
         <div className="about-content">
           <p className="about-text">
